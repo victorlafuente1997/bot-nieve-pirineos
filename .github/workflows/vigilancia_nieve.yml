@@ -1,0 +1,42 @@
+name: Vigilancia Nieve Pirineos
+
+on:
+  schedule:
+    # Se ejecuta cada 30 minutos (cambia a '*/15 * * * *' si el repo es público)
+    - cron: '*/30 * * * *'
+  workflow_dispatch: # Permite lanzarlo manualmente con un botón
+
+permissions:
+  contents: write # Necesario para guardar estado_nieve.json en el repo
+
+jobs:
+  comprobar-nieve:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias y Chromium
+        run: |
+          pip install requests playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Ejecutar comprobación de nieve
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_IDS: ${{ secrets.CHAT_IDS }}
+        run: python bot_github.py
+
+      - name: Guardar estado actualizado
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add estado_nieve.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualizar estado nieve" && git push)
