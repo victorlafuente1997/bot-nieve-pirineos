@@ -1,41 +1,25 @@
 {
   "nevando": {
-    "Bonaigua (2.262 m)": {
-      "inicio_ts": 1796519089.1027675,
-      "ultimo_aviso_ts": 1796547783.2742035
-    },
-    "Espot (2.519 m)": {
-      "inicio_ts": 1796519089.1027675,
-      "ultimo_aviso_ts": 1796547783.2742035
-    },
-    "Cadí Nord (2.145 m) - Prat d'Aguiló": {
-      "inicio_ts": 1796519089.1027675,
-      "ultimo_aviso_ts": 1796547783.2742035
-    },
-    "Sasseuva (2.226 m)": {
-      "inicio_ts": 1796547783.2742035,
-      "ultimo_aviso_ts": 1796547783.2742035
-    },
     "Boí (2.537 m)": {
       "inicio_ts": 1796547783.2742035,
-      "ultimo_aviso_ts": 1796547783.2742035
+      "ultimo_aviso_ts": 1796580200.4450405
     },
     "Certascan (2.398 m)": {
       "inicio_ts": 1796547783.2742035,
-      "ultimo_aviso_ts": 1796547783.2742035
+      "ultimo_aviso_ts": 1796580200.4450405
     },
     "Malniu (2.229 m)": {
       "inicio_ts": 1796547783.2742035,
-      "ultimo_aviso_ts": 1796547783.2742035
+      "ultimo_aviso_ts": 1796580200.4450405
     },
     "Núria (1.971 m)": {
       "inicio_ts": 1796547783.2742035,
-      "ultimo_aviso_ts": 1796547783.2742035
+      "ultimo_aviso_ts": 1796580200.4450405
     }
   },
   "precip_acumulada": {
     "Sasseuva (2.226 m)": 0.9,
-    "Boí (2.537 m)": 4.9,
+    "Boí (2.537 m)": 5.1,
     "Bonaigua (2.262 m)": 2.3,
     "Certascan (2.398 m)": 0.1,
     "Malniu (2.229 m)": 1.4,
@@ -43,17 +27,17 @@
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 5.4,
     "la Vall d'en Bas": 0.1,
     "Núria (1.971 m)": 0.1,
-    "Santuari de Queralt": 1.5
+    "Santuari de Queralt": 1.7
   },
   "grosor_nieve": {
     "Sasseuva (2.226 m)": 18.0,
-    "Boí (2.537 m)": 116.0,
+    "Boí (2.537 m)": 25.0,
     "Bonaigua (2.262 m)": 11.0,
-    "Certascan (2.398 m)": 3.0,
+    "Certascan (2.398 m)": 4.0,
     "Espot (2.519 m)": 10.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 16.0,
-    "Núria (1.971 m)": 5.0,
-    "Malniu (2.229 m)": 1.0
+    "Núria (1.971 m)": 8.0,
+    "Malniu (2.229 m)": 2.0
   },
   "prevision": {
     "Baqueira - Bonaigua (2072m)": "2026-12-06T02:00_2026-12-06T02:00",
