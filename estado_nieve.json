@@ -1,23 +1,19 @@
 {
   "nevando": {
-    "Bonaigua (2.262 m)": {
-      "inicio_ts": 1797504085.99334,
-      "ultimo_aviso_ts": 1797613456.7022007
-    },
-    "Espot (2.519 m)": {
-      "inicio_ts": 1797594310.7645485,
-      "ultimo_aviso_ts": 1797613456.7022007
-    },
     "Cadí Nord (2.145 m) - Prat d'Aguiló": {
       "inicio_ts": 1797613456.7022007,
-      "ultimo_aviso_ts": 1797613456.7022007
+      "ultimo_aviso_ts": 1797628523.4201372
+    },
+    "Certascan (2.398 m)": {
+      "inicio_ts": 1797628523.4201372,
+      "ultimo_aviso_ts": 1797628523.4201372
     }
   },
   "precip_acumulada": {
     "Sasseuva (2.226 m)": 0.0,
     "Boí (2.537 m)": 0.0,
     "Bonaigua (2.262 m)": 0.1,
-    "Certascan (2.398 m)": 0.4,
+    "Certascan (2.398 m)": 0.6,
     "Malniu (2.229 m)": 0.0,
     "Espot (2.519 m)": 0.4,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.5,
@@ -31,7 +27,7 @@
     "Bonaigua (2.262 m)": 17.0,
     "Certascan (2.398 m)": 10.0,
     "Espot (2.519 m)": 7.0,
-    "Cadí Nord (2.145 m) - Prat d'Aguiló": 19.0,
+    "Cadí Nord (2.145 m) - Prat d'Aguiló": 20.0,
     "Núria (1.971 m)": 12.0,
     "Malniu (2.229 m)": 4.0
   },
@@ -45,8 +41,8 @@
     "La Molina / Tosa d'Alp (2537m)": "2026-12-18T10:00_2026-12-18T11:00",
     "Vallter / Ulldeter (2220m)": "2026-12-19T18:00_2026-12-19T21:00",
     "Port del Comte (1700m)": "2026-12-18T09:00_2026-12-18T10:00",
-    "Lles / Aransa (1986m)": "2026-12-19T19:00_2026-12-19T19:00",
+    "Lles / Aransa (1986m)": "2026-12-19T21:00_2026-12-19T21:00",
     "Masella (1600m)": "2026-12-19T19:00_2026-12-19T19:00",
-    "Vall de Núria (1964m)": "2026-12-18T18:00_2026-12-18T18:00"
+    "Vall de Núria (1964m)": "2026-12-18T17:00_2026-12-18T18:00"
   }
 }
