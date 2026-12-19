@@ -1,12 +1,37 @@
 {
-  "nevando": {},
+  "nevando": {
+    "Bonaigua (2.262 m)": {
+      "inicio_ts": 1797659393.1777952,
+      "ultimo_aviso_ts": 1797659393.1777952
+    },
+    "Certascan (2.398 m)": {
+      "inicio_ts": 1797659393.1777952,
+      "ultimo_aviso_ts": 1797659393.1777952
+    },
+    "Malniu (2.229 m)": {
+      "inicio_ts": 1797659393.1777952,
+      "ultimo_aviso_ts": 1797659393.1777952
+    },
+    "Espot (2.519 m)": {
+      "inicio_ts": 1797659393.1777952,
+      "ultimo_aviso_ts": 1797659393.1777952
+    },
+    "Cadí Nord (2.145 m) - Prat d'Aguiló": {
+      "inicio_ts": 1797659393.1777952,
+      "ultimo_aviso_ts": 1797659393.1777952
+    },
+    "Núria (1.971 m)": {
+      "inicio_ts": 1797659393.1777952,
+      "ultimo_aviso_ts": 1797659393.1777952
+    }
+  },
   "precip_acumulada": {
     "Sasseuva (2.226 m)": 0.0,
     "Boí (2.537 m)": 0.0,
     "Bonaigua (2.262 m)": 0.0,
     "Certascan (2.398 m)": 0.0,
     "Malniu (2.229 m)": 0.0,
-    "Espot (2.519 m)": 0.0,
+    "Espot (2.519 m)": 0.1,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.0,
@@ -15,25 +40,25 @@
   "grosor_nieve": {
     "Sasseuva (2.226 m)": 17.0,
     "Boí (2.537 m)": 20.0,
-    "Bonaigua (2.262 m)": 14.0,
-    "Certascan (2.398 m)": 7.0,
+    "Bonaigua (2.262 m)": 16.0,
+    "Certascan (2.398 m)": 8.0,
     "Espot (2.519 m)": 0.0,
-    "Cadí Nord (2.145 m) - Prat d'Aguiló": 19.0,
-    "Núria (1.971 m)": 9.0,
-    "Malniu (2.229 m)": 1.0
+    "Cadí Nord (2.145 m) - Prat d'Aguiló": 20.0,
+    "Núria (1.971 m)": 10.0,
+    "Malniu (2.229 m)": 4.0
   },
   "prevision": {
     "Baqueira Beret (1800m)": "2026-12-19T17:00_2026-12-19T17:00",
     "Baqueira - Bonaigua (2072m)": "2026-12-19T15:00_2026-12-19T17:00",
-    "Boí Taüll (2020m)": "2026-12-19T10:00_2026-12-19T20:00",
-    "Espot / Refugi d'Amitges (2365m)": "2026-12-19T01:00_2026-12-19T04:00",
-    "Port Ainé (2000m)": "2026-12-19T11:00_2026-12-19T12:00",
+    "Boí Taüll (2020m)": "2026-12-19T10:00_2026-12-19T17:00",
+    "Espot / Refugi d'Amitges (2365m)": "2026-12-19T00:00_2026-12-19T20:00",
+    "Port Ainé (2000m)": "2026-12-19T12:00_2026-12-19T12:00",
     "Tavascan (1750m)": "2026-12-19T17:00_2026-12-19T18:00",
-    "La Molina / Tosa d'Alp (2537m)": "2026-12-19T03:00_2026-12-19T03:00",
+    "La Molina / Tosa d'Alp (2537m)": "2026-12-19T10:00_2026-12-19T21:00",
     "Vallter / Ulldeter (2220m)": "2026-12-19T18:00_2026-12-19T22:00",
-    "Port del Comte (1700m)": "2026-12-19T05:00_2026-12-19T05:00",
+    "Port del Comte (1700m)": "2026-12-19T04:00_2026-12-19T04:00",
     "Lles / Aransa (1986m)": "2026-12-19T18:00_2026-12-19T21:00",
     "Masella (1600m)": "2026-12-19T19:00_2026-12-19T19:00",
-    "Vall de Núria (1964m)": "2026-12-19T19:00_2026-12-19T19:00"
+    "Vall de Núria (1964m)": "2026-12-19T19:00_2026-12-19T21:00"
   }
 }
