@@ -2,40 +2,36 @@
   "nevando": {
     "Sasseuva (2.226 m)": {
       "inicio_ts": 1797749132.8612838,
-      "ultimo_aviso_ts": 1797788202.60712
+      "ultimo_aviso_ts": 1797800082.3779855
     },
     "Boí (2.537 m)": {
       "inicio_ts": 1797749132.8612838,
-      "ultimo_aviso_ts": 1797788202.60712
+      "ultimo_aviso_ts": 1797800082.3779855
     },
     "Certascan (2.398 m)": {
       "inicio_ts": 1797749132.8612838,
-      "ultimo_aviso_ts": 1797788202.60712
+      "ultimo_aviso_ts": 1797800082.3779855
     },
     "Malniu (2.229 m)": {
       "inicio_ts": 1797749132.8612838,
-      "ultimo_aviso_ts": 1797788202.60712
+      "ultimo_aviso_ts": 1797800082.3779855
     },
     "Espot (2.519 m)": {
       "inicio_ts": 1797749132.8612838,
-      "ultimo_aviso_ts": 1797788202.60712
-    },
-    "Núria (1.971 m)": {
-      "inicio_ts": 1797749132.8612838,
-      "ultimo_aviso_ts": 1797788202.60712
+      "ultimo_aviso_ts": 1797800082.3779855
     },
     "Bonaigua (2.262 m)": {
       "inicio_ts": 1797771483.6771424,
-      "ultimo_aviso_ts": 1797788202.60712
+      "ultimo_aviso_ts": 1797800082.3779855
     }
   },
   "precip_acumulada": {
-    "Sasseuva (2.226 m)": 9.8,
+    "Sasseuva (2.226 m)": 11.2,
     "Boí (2.537 m)": 0.5,
-    "Bonaigua (2.262 m)": 8.0,
-    "Certascan (2.398 m)": 19.8,
-    "Malniu (2.229 m)": 3.5,
-    "Espot (2.519 m)": 15.9,
+    "Bonaigua (2.262 m)": 9.2,
+    "Certascan (2.398 m)": 24.5,
+    "Malniu (2.229 m)": 4.3,
+    "Espot (2.519 m)": 19.6,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.4,
@@ -43,13 +39,13 @@
   },
   "grosor_nieve": {
     "Sasseuva (2.226 m)": 52.0,
-    "Boí (2.537 m)": 28.0,
-    "Bonaigua (2.262 m)": 31.0,
-    "Certascan (2.398 m)": 46.0,
+    "Boí (2.537 m)": 29.0,
+    "Bonaigua (2.262 m)": 32.0,
+    "Certascan (2.398 m)": 49.0,
     "Espot (2.519 m)": 3.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 21.0,
     "Núria (1.971 m)": 8.0,
-    "Malniu (2.229 m)": 3.0
+    "Malniu (2.229 m)": 4.0
   },
   "prevision": {
     "Baqueira Beret (1800m)": "2026-12-20T06:00_2026-12-20T06:00",
