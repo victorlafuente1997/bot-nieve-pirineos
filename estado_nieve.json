@@ -1,20 +1,11 @@
 {
-  "nevando": {
-    "Bonaigua (2.262 m)": {
-      "inicio_ts": 1798045007.7547033,
-      "ultimo_aviso_ts": 1798062313.7773497
-    },
-    "Certascan (2.398 m)": {
-      "inicio_ts": 1798062313.7773497,
-      "ultimo_aviso_ts": 1798062313.7773497
-    }
-  },
+  "nevando": {},
   "precip_acumulada": {
     "Sasseuva (2.226 m)": 0.0,
     "Boí (2.537 m)": 0.0,
-    "Bonaigua (2.262 m)": 0.5,
-    "Certascan (2.398 m)": 0.6,
-    "Malniu (2.229 m)": 0.2,
+    "Bonaigua (2.262 m)": 0.0,
+    "Certascan (2.398 m)": 0.0,
+    "Malniu (2.229 m)": 0.0,
     "Espot (2.519 m)": 0.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
@@ -22,17 +13,14 @@
     "Santuari de Queralt": 0.0
   },
   "grosor_nieve": {
-    "Sasseuva (2.226 m)": 67.0,
-    "Boí (2.537 m)": 27.0,
-    "Bonaigua (2.262 m)": 59.0,
-    "Certascan (2.398 m)": 51.0,
-    "Espot (2.519 m)": 1.0,
+    "Sasseuva (2.226 m)": 62.0,
+    "Boí (2.537 m)": 25.0,
+    "Bonaigua (2.262 m)": 51.0,
+    "Certascan (2.398 m)": 39.0,
+    "Espot (2.519 m)": 0.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 24.0,
-    "Núria (1.971 m)": 10.0,
-    "Malniu (2.229 m)": 32.0
+    "Núria (1.971 m)": 8.0,
+    "Malniu (2.229 m)": 26.0
   },
-  "prevision": {
-    "Baqueira Beret (1800m)": "2026-12-23T00:00_2026-12-23T00:00",
-    "Tavascan (1750m)": "2026-12-23T00:00_2026-12-23T01:00"
-  }
+  "prevision": {}
 }
