@@ -1,23 +1,32 @@
 {
-  "nevando": {},
+  "nevando": {
+    "Sasseuva (2.226 m)": {
+      "inicio_ts": 1798103031.0319614,
+      "ultimo_aviso_ts": 1798103031.0319614
+    },
+    "Espot (2.519 m)": {
+      "inicio_ts": 1798103031.0319614,
+      "ultimo_aviso_ts": 1798103031.0319614
+    }
+  },
   "precip_acumulada": {
     "Sasseuva (2.226 m)": 0.0,
     "Boí (2.537 m)": 0.0,
     "Bonaigua (2.262 m)": 0.0,
     "Certascan (2.398 m)": 0.0,
     "Malniu (2.229 m)": 0.0,
-    "Espot (2.519 m)": 0.0,
+    "Espot (2.519 m)": 0.2,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.0,
     "Santuari de Queralt": 0.0
   },
   "grosor_nieve": {
-    "Sasseuva (2.226 m)": 62.0,
+    "Sasseuva (2.226 m)": 63.0,
     "Boí (2.537 m)": 25.0,
     "Bonaigua (2.262 m)": 51.0,
     "Certascan (2.398 m)": 39.0,
-    "Espot (2.519 m)": 0.0,
+    "Espot (2.519 m)": 1.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 24.0,
     "Núria (1.971 m)": 8.0,
     "Malniu (2.229 m)": 26.0
