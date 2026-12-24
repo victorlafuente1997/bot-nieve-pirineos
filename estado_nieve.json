@@ -1,12 +1,8 @@
 {
   "nevando": {
-    "Sasseuva (2.226 m)": {
-      "inicio_ts": 1798103031.0319614,
-      "ultimo_aviso_ts": 1798103031.0319614
-    },
     "Espot (2.519 m)": {
       "inicio_ts": 1798103031.0319614,
-      "ultimo_aviso_ts": 1798103031.0319614
+      "ultimo_aviso_ts": 1798130466.4291818
     }
   },
   "precip_acumulada": {
@@ -15,7 +11,7 @@
     "Bonaigua (2.262 m)": 0.0,
     "Certascan (2.398 m)": 0.0,
     "Malniu (2.229 m)": 0.0,
-    "Espot (2.519 m)": 0.2,
+    "Espot (2.519 m)": 0.3,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.0,
