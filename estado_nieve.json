@@ -6,21 +6,21 @@
     "Bonaigua (2.262 m)": 0.0,
     "Certascan (2.398 m)": 0.0,
     "Malniu (2.229 m)": 0.0,
-    "Espot (2.519 m)": 0.3,
+    "Espot (2.519 m)": 0.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.0,
     "Santuari de Queralt": 0.0
   },
   "grosor_nieve": {
-    "Sasseuva (2.226 m)": 63.0,
+    "Sasseuva (2.226 m)": 58.0,
     "Boí (2.537 m)": 25.0,
-    "Bonaigua (2.262 m)": 51.0,
-    "Certascan (2.398 m)": 39.0,
+    "Bonaigua (2.262 m)": 47.0,
+    "Certascan (2.398 m)": 37.0,
     "Espot (2.519 m)": 1.0,
-    "Cadí Nord (2.145 m) - Prat d'Aguiló": 24.0,
-    "Núria (1.971 m)": 8.0,
-    "Malniu (2.229 m)": 26.0
+    "Cadí Nord (2.145 m) - Prat d'Aguiló": 23.0,
+    "Núria (1.971 m)": 7.0,
+    "Malniu (2.229 m)": 17.0
   },
   "prevision": {}
 }
