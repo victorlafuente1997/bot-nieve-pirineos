@@ -2,28 +2,28 @@
   "nevando": {
     "Certascan (2.398 m)": {
       "inicio_ts": 1798362345.965051,
-      "ultimo_aviso_ts": 1798388743.2562537
+      "ultimo_aviso_ts": 1798404694.4336295
     },
     "Espot (2.519 m)": {
       "inicio_ts": 1798362345.965051,
-      "ultimo_aviso_ts": 1798388743.2562537
+      "ultimo_aviso_ts": 1798404694.4336295
     },
     "Sasseuva (2.226 m)": {
       "inicio_ts": 1798388743.2562537,
-      "ultimo_aviso_ts": 1798388743.2562537
+      "ultimo_aviso_ts": 1798404694.4336295
     },
     "Bonaigua (2.262 m)": {
       "inicio_ts": 1798388743.2562537,
-      "ultimo_aviso_ts": 1798388743.2562537
+      "ultimo_aviso_ts": 1798404694.4336295
     }
   },
   "precip_acumulada": {
-    "Sasseuva (2.226 m)": 0.3,
+    "Sasseuva (2.226 m)": 0.4,
     "Boí (2.537 m)": 0.1,
-    "Bonaigua (2.262 m)": 0.3,
-    "Certascan (2.398 m)": 3.1,
+    "Bonaigua (2.262 m)": 1.4,
+    "Certascan (2.398 m)": 5.9,
     "Malniu (2.229 m)": 0.0,
-    "Espot (2.519 m)": 0.8,
+    "Espot (2.519 m)": 1.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
     "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.0,
@@ -41,8 +41,8 @@
   },
   "prevision": {
     "Baqueira Beret (1800m)": "2026-12-27T16:00_2026-12-28T02:00",
-    "Baqueira - Bonaigua (2072m)": "2026-12-27T15:00_2026-12-28T03:00",
+    "Baqueira - Bonaigua (2072m)": "2026-12-27T17:00_2026-12-28T03:00",
     "Espot / Refugi d'Amitges (2365m)": "2026-12-27T12:00_2026-12-27T12:00",
-    "Tavascan (1750m)": "2026-12-27T13:00_2026-12-28T00:00"
+    "Tavascan (1750m)": "2026-12-27T13:00_2026-12-27T17:00"
   }
 }
