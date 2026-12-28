@@ -1,8 +1,8 @@
 {
   "nevando": {
-    "Certascan (2.398 m)": {
-      "inicio_ts": 1798362345.965051,
-      "ultimo_aviso_ts": 1798441605.8098092
+    "Espot (2.519 m)": {
+      "inicio_ts": 1798480798.602092,
+      "ultimo_aviso_ts": 1798480798.602092
     }
   },
   "precip_acumulada": {
@@ -19,10 +19,10 @@
   },
   "grosor_nieve": {
     "Sasseuva (2.226 m)": 53.0,
-    "Boí (2.537 m)": 24.0,
+    "Boí (2.537 m)": 23.0,
     "Bonaigua (2.262 m)": 42.0,
-    "Certascan (2.398 m)": 28.0,
-    "Espot (2.519 m)": 0.0,
+    "Certascan (2.398 m)": 27.0,
+    "Espot (2.519 m)": 1.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 22.0,
     "Núria (1.971 m)": 5.0,
     "Malniu (2.229 m)": 13.0
