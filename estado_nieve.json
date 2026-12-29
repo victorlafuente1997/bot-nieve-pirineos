@@ -1,10 +1,5 @@
 {
-  "nevando": {
-    "Espot (2.519 m)": {
-      "inicio_ts": 1798480798.602092,
-      "ultimo_aviso_ts": 1798480798.602092
-    }
-  },
+  "nevando": {},
   "precip_acumulada": {
     "Sasseuva (2.226 m)": 0.0,
     "Boí (2.537 m)": 0.0,
@@ -18,19 +13,16 @@
     "Santuari de Queralt": 0.0
   },
   "grosor_nieve": {
-    "Sasseuva (2.226 m)": 53.0,
+    "Sasseuva (2.226 m)": 50.0,
     "Boí (2.537 m)": 23.0,
-    "Bonaigua (2.262 m)": 42.0,
-    "Certascan (2.398 m)": 27.0,
+    "Bonaigua (2.262 m)": 39.0,
+    "Certascan (2.398 m)": 25.0,
     "Espot (2.519 m)": 1.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 22.0,
-    "Núria (1.971 m)": 5.0,
-    "Malniu (2.229 m)": 13.0
+    "Núria (1.971 m)": 4.0,
+    "Malniu (2.229 m)": 12.0
   },
   "prevision": {
-    "Baqueira Beret (1800m)": "2026-12-28T00:00_2026-12-28T01:00",
-    "Baqueira - Bonaigua (2072m)": "2026-12-28T00:00_2026-12-28T02:00",
-    "Espot / Refugi d'Amitges (2365m)": "2026-12-28T00:00_2026-12-28T01:00",
-    "Tavascan (1750m)": "2026-12-28T00:00_2026-12-28T01:00"
+    "Boí Taüll (2020m)": "2026-12-30T22:00_2026-12-30T23:00"
   }
 }
