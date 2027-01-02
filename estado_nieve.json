@@ -1,58 +1,44 @@
 {
   "nevando": {
-    "Malniu (2.229 m)": {
-      "inicio_ts": 1798793155.5904264,
-      "ultimo_aviso_ts": 1798842847.0496445
-    },
-    "Sasseuva (2.226 m)": {
-      "inicio_ts": 1798822765.1863005,
-      "ultimo_aviso_ts": 1798842847.0496445
-    },
-    "Bonaigua (2.262 m)": {
-      "inicio_ts": 1798822765.1863005,
-      "ultimo_aviso_ts": 1798842847.0496445
-    },
-    "Certascan (2.398 m)": {
-      "inicio_ts": 1798822765.1863005,
-      "ultimo_aviso_ts": 1798842847.0496445
-    },
-    "Espot (2.519 m)": {
-      "inicio_ts": 1798822765.1863005,
-      "ultimo_aviso_ts": 1798842847.0496445
+    "Núria (1.971 m)": {
+      "inicio_ts": 1798858772.8372903,
+      "ultimo_aviso_ts": 1798858772.8372903
     }
   },
   "precip_acumulada": {
-    "Sasseuva (2.226 m)": 2.5,
+    "Sasseuva (2.226 m)": 0.0,
     "Boí (2.537 m)": 0.0,
-    "Bonaigua (2.262 m)": 3.5,
-    "Certascan (2.398 m)": 11.3,
-    "Malniu (2.229 m)": 0.5,
-    "Espot (2.519 m)": 2.6,
+    "Bonaigua (2.262 m)": 0.1,
+    "Certascan (2.398 m)": 0.0,
+    "Malniu (2.229 m)": 0.0,
+    "Espot (2.519 m)": 0.0,
     "Cadí Nord (2.145 m) - Prat d'Aguiló": 0.0,
-    "la Vall d'en Bas": 0.1,
+    "la Vall d'en Bas": 0.0,
     "Núria (1.971 m)": 0.0,
     "Santuari de Queralt": 0.0
   },
   "grosor_nieve": {
-    "Sasseuva (2.226 m)": 62.0,
-    "Boí (2.537 m)": 23.0,
-    "Bonaigua (2.262 m)": 48.0,
+    "Sasseuva (2.226 m)": 61.0,
+    "Boí (2.537 m)": 21.0,
+    "Bonaigua (2.262 m)": 46.0,
     "Certascan (2.398 m)": 36.0,
     "Espot (2.519 m)": 0.0,
-    "Cadí Nord (2.145 m) - Prat d'Aguiló": 22.0,
-    "Núria (1.971 m)": 5.0,
-    "Malniu (2.229 m)": 10.0
+    "Cadí Nord (2.145 m) - Prat d'Aguiló": 21.0,
+    "Núria (1.971 m)": 6.0,
+    "Malniu (2.229 m)": 8.0
   },
   "prevision": {
-    "Baqueira Beret (1800m)": "2027-01-01T00:00_2027-01-01T02:00",
-    "Baqueira - Bonaigua (2072m)": "2027-01-01T00:00_2027-01-01T02:00",
-    "Espot / Refugi d'Amitges (2365m)": "2027-01-01T00:00_2027-01-01T02:00",
-    "Tavascan (1750m)": "2027-01-01T00:00_2027-01-01T01:00",
-    "Vall de Núria (1964m)": "2027-01-02T20:00_2027-01-02T23:00",
-    "Vallter / Ulldeter (2220m)": "2027-01-02T12:00_2027-01-02T12:00",
-    "La Molina / Tosa d'Alp (2537m)": "2027-01-02T11:00_2027-01-02T13:00",
-    "Boí Taüll (2020m)": "2027-01-01T12:00_2027-01-01T18:00",
-    "Port Ainé (2000m)": "2027-01-01T12:00_2027-01-01T12:00",
-    "Lles / Aransa (1986m)": "2027-01-02T19:00_2027-01-02T23:00"
+    "Baqueira Beret (1800m)": "2027-01-02T12:00_2027-01-03T03:00",
+    "Baqueira - Bonaigua (2072m)": "2027-01-02T05:00_2027-01-02T05:00",
+    "Espot / Refugi d'Amitges (2365m)": "2027-01-02T05:00_2027-01-03T23:00",
+    "Tavascan (1750m)": "2027-01-02T05:00_2027-01-02T10:00",
+    "Vall de Núria (1964m)": "2027-01-02T20:00_2027-01-03T05:00",
+    "Vallter / Ulldeter (2220m)": "2027-01-02T16:00_2027-01-02T16:00",
+    "La Molina / Tosa d'Alp (2537m)": "2027-01-02T07:00_2027-01-02T10:00",
+    "Boí Taüll (2020m)": "2027-01-02T05:00_2027-01-02T05:00",
+    "Port Ainé (2000m)": "2027-01-02T13:00_2027-01-02T13:00",
+    "Lles / Aransa (1986m)": "2027-01-02T18:00_2027-01-03T04:00",
+    "Masella (1600m)": "2027-01-03T20:00_2027-01-03T23:00",
+    "Port del Comte (1700m)": "2027-01-03T19:00_2027-01-03T23:00"
   }
 }
